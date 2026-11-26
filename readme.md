@@ -1,7 +1,7 @@
 # AI Safety, Security & Responsible AI
 ## Plus: AI Test Automation, Observability & Performance
 
-*A practical field guide (~10 pages). Last reviewed: November 2026. Tool names, API versions and framework details change often, so verify against current vendor documentation before adopting.*
+*A practical field guide*
 
 ---
 
